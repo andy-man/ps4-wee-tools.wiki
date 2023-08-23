@@ -70,9 +70,7 @@ together with OMSK (cover and demo downloader)
 
 ### Boot mode
 
-FE - Development Mode
-FB - Assist Mode
-FF - Release Mode
+FE - Development Mode, FB - Assist Mode, FF - Release Mode
 
 ### MANU Mode
 
