@@ -1,8 +1,8 @@
-## sFlash (NOR) tools
+## [sFlash (NOR) tools](/andy-man/ps4-wee-tools/wiki/sFlash-tools)
 * PS4 Nor dump info
   * MD5, SKU, Region, SN / Mobo SN, Southbridge
   * Torus (WiFi), MAC, HDD, FW (current, minimal), FW2 ver probability
-* [Flags setup](/andy-man/ps4-wee-tools/wiki/PS4-Flags)
+* Flags setup
   * boot mode, safe boot, update mode, arcade mode, kiosk mode (idu)
   * registry recovery, manu, button swap, memory budget, slow hdd mode
 * System flags cleaning
@@ -17,16 +17,15 @@
   * Base validation and entropy stats
   * EMC CFW for Aeolia
 
-## Syscon tools
-* Syscon check
-* Patchable status check
+## [Syscon tool](/andy-man/ps4-wee-tools/wiki/Syscon-tool)
+* Syscon dump info
 * SNVS blocks viewer (records and flatdata)
 * Manual SNVS patch
 * Auto SNVS patch (3 modes)
 * SNVS rebuilding
 * Boot mode selection
 
-## Common tools
+## [Common tools](/andy-man/ps4-wee-tools/wiki/Common-tools)
 * File browser
 * Terminal (UART) with highlighting
 * Multy files compare
