@@ -9,7 +9,7 @@
 * Memory clock editing (GDDR5)
 * SAMU boot flag edit
 * Slot switch (FW revert / Downgrade)
-* Additional tools
+* [Advanced tools](/andy-man/ps4-wee-tools/wiki/Advanced-sFlash-tools)
   * Extract NOR's partitions
   * Build dump from extracted files
   * View / Recover HDD EAP keys
@@ -17,7 +17,7 @@
   * Base validation and entropy stats
   * EMC CFW for Aeolia
 
-## [Syscon tool](/andy-man/ps4-wee-tools/wiki/Syscon-tool)
+## [Syscon tool](/andy-man/ps4-wee-tools/wiki/Syscon-tools)
 * Syscon dump info
 * SNVS blocks viewer (records and flatdata)
 * Manual SNVS patch
