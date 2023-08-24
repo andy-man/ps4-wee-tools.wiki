@@ -1,5 +1,32 @@
-## Extract NOR's partitions
-## Build dump from extracted files
+## Extract/Build sflash' partitions 
+
+These options allows you to extract partitions to folder (SN of console) and make some changes (f.e. replace/patch wifi fw or anything else)
+
+And then you can build everything back
+
+    s0_header        > s0_head
+    s0_active_slot   > s0_act_slot
+    s0_MBR1          > s0_mbr1
+    s0_MBR2          > s0_mbr2
+    s0_emc_ipl_a     > sflash0s0x32
+    s0_emc_ipl_b     > sflash0s0x32b
+    s0_eap_kbl       > sflash0s0x33
+    s0_wifi          > sflash0s0x38
+    s0_nvs           > sflash0s0x34
+    s0_blank         > sflash0s0x0
+    s1_header        > s1_head.crypt
+    s1_active_slot   > s1_act_slot.crypt
+    s1_MBR1          > s1_mbr1.crypt
+    s1_MBR2          > s1_mbr2.crypt
+    s1_samu_ipl_a    > sflash0s1.cryptx2
+    s1_samu_ipl_b    > sflash0s1.cryptx2b
+    s1_idata         > sflash0s1.cryptx1
+    s1_bd_hrl        > sflash0s1.cryptx39
+    s1_VTRM          > sflash0s1.cryptx6
+    s1_CoreOS_A      > sflash0s1.cryptx3
+    s1_CoreOS_B      > sflash0s1.cryptx3b
+    s1_blank         > sflash0s1.cryptx40
+
 ## View / Recover HDD EAP keys
 ## Get HDD EAP keys [keys.bin]
 ## Base validation and entropy stats
@@ -8,7 +35,6 @@
 EMC (External Micro Controller / southbridge) is a “peripheral” processor on the PS4, that is mostly used for diagnostics/debug/peripheral control.
 
 You can use this CFW to change temperature limits, generate some beeps, change the PS4’s fan speed, control leds and syscon.
-It gives you low level control on a processor used for diagnostics and to control some PS4 peripherals.
 This will only work on Phat PS4s models CUH-1000 and CUH-1100.
 
 Use [JaiBrute2](https://jaicrab.org/Ps4/Tools/UART/JaiBrute2.zip) to send commands bellow. Additional info about [JaiBrute](https://jaicrab.org/?&a=Ps4/Tools/UART)
