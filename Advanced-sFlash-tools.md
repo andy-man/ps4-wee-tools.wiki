@@ -28,8 +28,82 @@ And then you can build everything back
     s1_blank         > sflash0s1.cryptx40
 
 ## View/Recover HDD EAP keys
+
+Eap key may have 0x40 and 0x60 bytes length.
+PS4 10xx/11xx models usually have only one key and 12xx/Slim/PRO models have backup key.
+
+Magic is **E5E5E501** and is located at few bytes before the key offset
+
+Setting the right key can fix "EAP key panic" errors
+
 ## Get HDD EAP keys [keys.bin]
+
+Additional info can be found here [PsDevWiki](https://www.psdevwiki.com/ps4/Mounting_HDD_in_Linux)
+
+After you get keys.bin you can use **Сryptmount** to access your PS4 hdd via PC (Linux or WSL for win10)
+
+**Сryptmount/cmtab example**
+
+        # /etc/cryptmount/cmtab - encrypted filesystem information for cryptmount
+        # try 'man 8 cryptmount' or 'man 5 cmtab' for more details
+        user {
+            dev=/dev/sdc13
+            dir=/mnt/c/Users/username/Desktop/user
+            flags=user,nofsck
+            fstype=ufs mountoptions=ro,noatime,noexec,ufstype=ufs2
+            cipher=aes-xts-plain64
+            keyfile=/mnt/c/Users/username/Desktop/keys.bin
+            keyformat=raw
+        }
+
+**Commands**
+
+Get Disk List (PowerShell Admin)
+
+`GET-CimInstance -query "SELECT * from Win32_DiskDrive"`
+
+Mount Disk with WSL2 (CommandLine Admin)
+
+`wsl --mount \\.\PHYSICALDRIVE1`
+
+Copy bzImage to User Profile (WSL)
+
+`powershell.exe /C 'Copy-Item .\arch\x86\boot\bzImage $env:USERPROFILE'`
+
+Add kernel entry to .wslconfig (WSL)
+
+`powershell.exe /C 'Write-Output [wsl2] nkernel=$env:USERPROFILE\bzImage | % {$_.replace("\","\\")} | Out-File $env:USERPROFILE\.wslconfig -encoding ASCII'`
+
+Mount user partition (found either at /dev/sdX27 or at /dev/sdX13)
+
+`sudo cryptmount user`
+
 ## Base validation and entropy stats
+
+Checks some known values (hash of emc, eap, wifi) and gets entropy stats
+
+        FW version 10.50 / Active slot B
+
+        Checking magics
+
+        header     : OK
+        MBR1       : OK
+        MBR2       : OK
+
+        Checking partitions
+
+        emc_ipl_a  : [1ec53a02094b615655d537dc2528be7c] OK FW 8.50 <-> 9.60
+        emc_ipl_b  : [78bcc7e6fcafd9a5de8c32d5bf802d09] OK FW OK
+        eap_kbl    : [536214ca8cd665157ce3e48b375c9496] OK FW OK
+        wifi       : [50b0085e8917ffca236bb449a81fd3eb] OK FW OK
+
+        Entropy statistics
+
+        Entropy    : 7.53813
+        0xFF       : 11.80%
+        0x00       : 2.34%
+        Other      : 85.85%
+
 ## EMC CFW for Aeolia
 
 EMC (External Micro Controller / southbridge) is a “peripheral” processor on the PS4, that is mostly used for diagnostics/debug/peripheral control.
