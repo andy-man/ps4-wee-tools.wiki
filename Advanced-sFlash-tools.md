@@ -121,18 +121,18 @@ Code is sum of all bytes + bitwise (&) 0xFF
 | 38 | rtc | Get RTC Counter / Status |
 | 8D | runseq |  |
 | B6 | s3state |  |
-| C4 | sb | switches the bank of the ps4, **ultra brick** |
+| C4 | sb | Switches the bank of the ps4, **ultra brick** |
 | 1B | sbnvs |  |
-| 79 | scfupdbegin | syscon update begin, **destroyer brick** |
-| 44 | scfupddl | syscon update download, **destroyer brick** |
-| AB | scfupdend | syscon update end, **destroyer brick** |
-| D0 | scnvsinit | initializes nvs, **ultra hyper mega brick** |
+| 79 | scfupdbegin | Syscon update begin, **destroyer brick** |
+| 44 | scfupddl | Syscon update download, **destroyer brick** |
+| AB | scfupdend | Syscon update end, **destroyer brick** |
+| D0 | scnvsinit | Initializes nvs, **ultra hyper mega brick** |
 | 75 | scpdis |  |
-| E8 | screset | resets syscon |
-| CB | scversion | gets syscon version |
+| E8 | screset | Resets syscon |
+| CB | scversion | Gets syscon version |
 | 37 | sdkversion |  |
-| 1D | sdnvs | sdnvs [partition number] [bank number] |
-| 11 | smlog | smlog [1] - Packet Log [on/off] |
+| 1D | sdnvs | `sdnvs [partition number] [bank number]` |
+| 11 | smlog | `smlog [1]` - Packet Log [on/off] |
 | 3D | socdmode | [PSQ] Soc download mode |
 | 76 | socuid | Gets socuid, also found in NVS |
 | 0D | spoff |  |
@@ -146,19 +146,19 @@ Code is sum of all bytes + bitwise (&) 0xFF
 | AF | stwb |  |
 | 65 | subsysid |  |
 | 44 | subsysinfo |  |
-| 5C | syspowdown | shutsdown system |
+| 5C | syspowdown | Shutsdown system |
 | A2 | task |  |
 | 17 | tempr | `tempr get` - Get temperature values |
 | 59 | temprlog |  |
 | 50 | testpcie |  |
 | AA | thrm |  |
-| 3E | uareq1 | command to gain more privileges, rsa |
-| 3F | uareq2 | command to gain more privileges, rsa |
-| F5 | version | gets emc version |
+| 3E | uareq1 | Command to gain more privileges, rsa |
+| 3F | uareq2 | Command to gain more privileges, rsa |
+| F5 | version | Gets emc version |
 | EC | vshinfo |  |
-| CD | w16 | writes in uint16_t to any place emc controls, **brick** |
-| CB | w32 | writes in uint32_t to any place emc controls, **brick** |
-| 9E | w8 | writes in uint8_t to any place emc controls, **brick** |
+| CD | w16 | Writes in uint16_t to any place emc controls, **brick** |
+| CB | w32 | Writes in uint32_t to any place emc controls, **brick** |
+| 9E | w8 | Writes in uint8_t to any place emc controls, **brick** |
 | 3C | wsc |  |
 
 **Responses:**
