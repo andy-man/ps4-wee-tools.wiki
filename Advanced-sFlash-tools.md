@@ -27,7 +27,7 @@ And then you can build everything back
     s1_CoreOS_B      > sflash0s1.cryptx3b
     s1_blank         > sflash0s1.cryptx40
 
-## View / Recover HDD EAP keys
+## View/Recover HDD EAP keys
 ## Get HDD EAP keys [keys.bin]
 ## Base validation and entropy stats
 ## EMC CFW for Aeolia
@@ -39,7 +39,7 @@ This will only work on Phat PS4s models CUH-1000 and CUH-1100.
 
 Use [JaiBrute2](https://jaicrab.org/Ps4/Tools/UART/JaiBrute2.zip) to send commands bellow. Additional info about [JaiBrute](https://jaicrab.org/?&a=Ps4/Tools/UART)
 
-List of commands (5.05)
+**List of commands:**
 
 | Code | Command | Description |
 |---|---|---|
@@ -150,6 +150,14 @@ List of commands (5.05)
 | CB | w32 | writes in uint32_t to any place emc controls, brick |
 | 9E | w8 | writes in uint8_t to any place emc controls, brick |
 | 3C | wsc |  |
-| 3A | OK | 00000000 |
+
+**Responses:**
+
+| Code | Text | Description |
+|---|---|---|
+| 4E | NG  E0000004 | Bad Checksum |
+| 51 | NG  F0000006 | Command no found |
+| 4C | NG  F0000001 | Incorrect argument |
+| 3A | OK  00000000 | Correct command |
 
 
