@@ -61,13 +61,13 @@ Code is sum of all bytes + bitwise (&) 0xFF
 | AB | W32 |  |
 | 7E | W8 |  |
 | F0 | _hdmi |  |
-| A3 | boot |  |
-| DA | bootadr |  |
+| A3 | boot | Boots the console |
+| DA | bootadr | [PSQ] boot address 00 |
 | 0A | bootenable |  |
-| 48 | bootmode |  |
-| 91 | buzzer |  |
+| 48 | bootmode | `bootmode 1` - Change bootmode (AUTO/Manual) |
+| 91 | buzzer | buzzer [1-7] - Beep stuff, 7 modes (?) available |
 | B4 | cb |  |
-| F7 | cclog |  |
+| F7 | cclog | `cclog [1-3]` - Toggle chip communications log |
 | 96 | ccul |  |
 | 1A | cec |  |
 | B2 | cktemprid |  |
@@ -78,67 +78,67 @@ Code is sum of all bytes + bitwise (&) 0xFF
 | 8C | ddrc |  |
 | 9B | ddrr |  |
 | A0 | ddrw |  |
-| 0B | devpm |  |
+| 0B | devpm | Get devices power mode (wlan, hdd, usb, bd, acdc, pg3, hdmi, gbe, sdio) |
 | 88 | dled |  |
 | 5F | dsarea |  |
-| E4 | ejectsw |  |
-| 7A | errlog |  |
-| 7C | etempr |  |
-| B2 | fdownmode |  |
-| 1B | fduty |  |
-| 74 | flimit |  |
-| FA | fmode |  |
-| 84 | fservo |  |
-| E9 | fsstate |  |
+| E4 | ejectsw | Toggles eject switch |
+| 7A | errlog | `errlog [0-1F]` - Gets error log, 32 possibilities (0-1F) |
+| 7C | etempr | `etempr get` - Get (Alert Limits, Alert Hysteresis, CriticalTempr Limits) |
+| B2 | fdownmode | `fdownmode [1]` - Run/Stop FataldownMode |
+| 1B | fduty | `fduty get` - Get duty |
+| 74 | flimit | `flimit get` - Get (MainSoc, Environment) max_duty and min_duty |
+| FA | fmode | Fan Mode List (AutoServo, Maximun, Minimun, Manual, end) |
+| 84 | fservo | `fservo get` - Get servo stats |
+| E9 | fsstate | `fsstate get` - Get ctempr, err, ierr, duty |
 | 68 | fstartup |  |
 | 97 | getmacadr |  |
-| 98 | halt |  |
+| 98 | halt | Halts the console |
 | 3D | haltmode |  |
 | 03 | hdmir |  |
 | 04 | hdmis |  |
-| B2 | hdmistate |  |
+| B2 | hdmistate | Get hdmi state (DP Video Setting) |
 | 08 | hdmiw |  |
 | 98 | help |  |
 | 33 | mbu |  |
-| 22 | mduty |  |
-| FE | nvscsum |  |
+| 22 | mduty | `mduty get` - Get MainSoc and Environment duty values |
+| FE | nvscsum | Get nvs' checksum |
 | FA | nvsinit |  |
 | CE | nvsl2sw |  |
 | 6A | osarea |  |
 | 96 | osbootparam |  |
 | 84 | osdebuginfo |  |
 | F2 | osstate |  |
-| 90 | pcie |  |
+| 90 | pcie | PCIe Device Status |
 | 5C | pdarea |  |
 | 6E | powcount |  |
-| 06 | powersw |  |
+| 06 | powersw | Toggles power switch |
 | 3B | powupcause |  |
 | D3 | qafinfo |  |
 | C8 | r16 |  |
 | C6 | r32 |  |
 | 99 | r8 |  |
-| FC | resetsw |  |
-| 38 | rtc |  |
+| FC | resetsw | Toggles reset switch |
+| 38 | rtc | Get RTC Counter / Status |
 | 8D | runseq |  |
 | B6 | s3state |  |
-| C4 | sb | switches the bank of the ps4, ultra brick |
+| C4 | sb | switches the bank of the ps4, **ultra brick** |
 | 1B | sbnvs |  |
-| 79 | scfupdbegin | syscon update begin, destroyer brick |
-| 44 | scfupddl | syscon update download, destroyer brick |
-| AB | scfupdend | syscon update end, destroyer brick |
-| D0 | scnvsinit | initializes nvs, ultra hyper mega brick |
+| 79 | scfupdbegin | syscon update begin, **destroyer brick** |
+| 44 | scfupddl | syscon update download, **destroyer brick** |
+| AB | scfupdend | syscon update end, **destroyer brick** |
+| D0 | scnvsinit | initializes nvs, **ultra hyper mega brick** |
 | 75 | scpdis |  |
-| E8 | screset |  |
-| CB | scversion |  |
+| E8 | screset | resets syscon |
+| CB | scversion | gets syscon version |
 | 37 | sdkversion |  |
-| 1D | sdnvs |  |
-| 11 | smlog |  |
-| 3D | socdmode |  |
-| 76 | socuid |  |
+| 1D | sdnvs | sdnvs [partition number] [bank number] |
+| 11 | smlog | smlog [1] - Packet Log [on/off] |
+| 3D | socdmode | [PSQ] Soc download mode |
+| 76 | socuid | Gets socuid, also found in NVS |
 | 0D | spoff |  |
 | AF | spon |  |
 | 15 | sqlog |  |
-| 77 | ssbdis |  |
+| 77 | ssbdis | [PSQ] boot disable |
 | F8 | startwd |  |
 | 10 | state |  |
 | 82 | stinfo |  |
@@ -146,19 +146,19 @@ Code is sum of all bytes + bitwise (&) 0xFF
 | AF | stwb |  |
 | 65 | subsysid |  |
 | 44 | subsysinfo |  |
-| 5C | syspowdown |  |
+| 5C | syspowdown | shutsdown system |
 | A2 | task |  |
-| 17 | tempr |  |
+| 17 | tempr | `tempr get` - Get temperature values |
 | 59 | temprlog |  |
 | 50 | testpcie |  |
 | AA | thrm |  |
-| 3E | uareq1 |  |
-| 3F | uareq2 |  |
-| F5 | version |  |
+| 3E | uareq1 | command to gain more privileges, rsa |
+| 3F | uareq2 | command to gain more privileges, rsa |
+| F5 | version | gets emc version |
 | EC | vshinfo |  |
-| CD | w16 | writes in uint16_t to any place emc controls, brick |
-| CB | w32 | writes in uint32_t to any place emc controls, brick |
-| 9E | w8 | writes in uint8_t to any place emc controls, brick |
+| CD | w16 | writes in uint16_t to any place emc controls, **brick** |
+| CB | w32 | writes in uint32_t to any place emc controls, **brick** |
+| 9E | w8 | writes in uint8_t to any place emc controls, **brick** |
 | 3C | wsc |  |
 
 **Responses:**
