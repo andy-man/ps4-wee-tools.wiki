@@ -37,7 +37,7 @@ EMC (External Micro Controller / southbridge) is a “peripheral” processor on
 You can use this CFW to change temperature limits, generate some beeps, change the PS4’s fan speed, control leds and syscon.
 This will only work on Phat PS4s models CUH-1000 and CUH-1100.
 
-Additional information about commands [JaiBrute](https://jaicrab.org/?&a=Ps4/Tools/UART)
+Additional information about commands [JaiBrute](https://jaicrab.org/?&a=Ps4/Tools/UART) and [PSDevWiki](https://www.psdevwiki.com/ps4/Southbridge#EMC_UART_Debug_Communication)
 
 Command send: **cmd:code (help:A9)**
 
