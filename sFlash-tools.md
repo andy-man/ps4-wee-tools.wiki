@@ -140,3 +140,22 @@ _Successful revert UART log (after syscon patch):_
 
     secure loader build: Sep 1 2021 05:19:44 (r10468:release_branches/release_09.000) [711MHz]
     standby 09600000
+
+## Legitimate CoreOS Patch
+
+We can use real slot switch pattern which is generated during PS4 update.
+
+Keep in mind: this method is only suitable for working consoles!
+
+**Steps:**
+
+1. Read first dump (if you've not done it already)
+2. Update the console to the SAME version via safe mode
+3. Read second dump (both slots have equal FW)
+
+Now you can patch first dump with data from second one using this wee-tool's option.
+
+After you will get XXX_legit_patch.bin. Flash it and patched syscon back to console.
+
+You are done! PS4 will load previous FW
+
