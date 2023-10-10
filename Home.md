@@ -9,6 +9,7 @@
 * Memory clock editing (GDDR5)
 * SAMU boot flag edit
 * Slot switch (FW revert / Downgrade)
+* Legitimate CoreOS Patch
 * [Advanced tools](/andy-man/ps4-wee-tools/wiki/Advanced-sFlash-tools)
   * Extract NOR's partitions
   * Build dump from extracted files
@@ -28,6 +29,9 @@
 ## [Common tools](/andy-man/ps4-wee-tools/wiki/Common-tools)
 * File browser
 * Terminal (UART) with highlighting
-* Multy files compare
+* SPIway flasher
+* Syscon r/w tool by Abkarino
+* Syscon reader by DarkNESmonk
+* Multi files compare
 * Pack / Unpack 2BLS files
 * Syscon reader
