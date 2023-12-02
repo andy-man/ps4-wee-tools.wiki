@@ -6,7 +6,7 @@ Those stuck on Jailbroken FWs (4.55 / 5.03 / 5.05+ / 5.5x / 6.xx / 6.20 / 6.72 /
 
 ## Method A - reusable 
 
-`Works almost with all models`
+`Works almost with all models (MTK is not confirmed)`
 
 1. Find a working phat 12xx console (master) 
 
