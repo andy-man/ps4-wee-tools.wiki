@@ -1,4 +1,4 @@
-# How to bypass SU-42118-6, SU-35888-2
+# NoBD: SU-42118-6, SU-35888-2
 
 Usually these errors mean that you have broken BD (BlueRay Drive)
 
