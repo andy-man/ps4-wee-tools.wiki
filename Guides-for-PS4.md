@@ -4,7 +4,9 @@ Usually these errors mean that you have broken BD (BlueRay Drive)
 
 Those stuck on Jailbroken FWs (4.55 / 5.03 / 5.05+ / 5.5x / 6.xx / 6.20 / 6.72 / 7.xx) could also use software method: PS4 NoBD Updater PKG by LightningMods
 
-## Method A - reusable (works almost with all models)
+## Method A - reusable 
+
+`Works almost with all models`
 
 1. Find a working phat 12xx console (master) 
 
@@ -28,7 +30,9 @@ Those stuck on Jailbroken FWs (4.55 / 5.03 / 5.05+ / 5.5x / 6.xx / 6.20 / 6.72 /
 
 * Master console had 11.00 FW
 
-## Method B - one time (works with phat 10xx, 11xx and PRO models only)
+## Method B - one time 
+
+`Works with phat 10xx, 11xx and PRO models only`
 
 1. Find a working drive daughterboard from any phat 1000, 1100 or pro dead console for example, and with FW lower than your current one.
 
