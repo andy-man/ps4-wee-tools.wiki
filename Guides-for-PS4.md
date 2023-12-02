@@ -34,7 +34,7 @@ Those stuck on Jailbroken FWs (4.55 / 5.03 / 5.05+ / 5.5x / 6.xx / 6.20 / 6.72 /
 
 `Works with phat 10xx, 11xx and PRO models only`
 
-1. Find a working drive daughterboard from any phat 1000, 1100 or pro dead console for example, and with FW lower than your current one.
+1. Find a working drive daughterboard from any phat 1000, 1100 or PRO (e.g. from dead console) with FW **lower** than your current one.
 
 1. Unsolder Renesas chip from it and keep it.
 
