@@ -33,6 +33,8 @@ Tests the memory within UART.
 It will do a checksum to confirm if its valid or not.
 Disable when finished to avoid issues!
 
+Memtest will not start if your GDDR has bga defects (DCT channels error).
+
 _Uart example (good):_
 
     memtest: 0x000000000 - 0x040000000, size: 0x040000000, pattern: RANDOM
