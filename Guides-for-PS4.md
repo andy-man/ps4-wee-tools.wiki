@@ -2,9 +2,13 @@
 
 Usually these errors mean that you have broken BD (BlueRay Drive)
 
-Those stuck on Jailbroken FWs (4.55 / 5.03 / 5.05+ / 5.5x / 6.xx / 6.20 / 6.72 / 7.xx) could also use software method: PS4 NoBD Updater PKG by LightningMods
+## SW Method
 
-## Method A - reusable 
+Those stuck on Jailbroken FWs (4.55 / 5.03 / 5.05+ / 5.5x / 6.xx / 6.20 / 6.72 / 7.xx) could also use software method: 
+
+[PS4 NoBD Updater PKG by LightningMods](https://lightningmods.github.io/guide/nobd-guide.html)
+
+## HW Method A - reusable 
 
 `Works almost with all models (MTK is not confirmed)`
 
@@ -30,7 +34,7 @@ Those stuck on Jailbroken FWs (4.55 / 5.03 / 5.05+ / 5.5x / 6.xx / 6.20 / 6.72 /
 
 * Master console had 11.00 FW
 
-## Method B - one time 
+## HW Method B - one time 
 
 `Works with phat 10xx, 11xx and PRO models only`
 
