@@ -62,7 +62,7 @@ Those stuck on Jailbroken FWs (4.55 / 5.03 / 5.05+ / 5.5x / 6.xx / 6.20 / 6.72 /
 
 ***
 
-## How to exit FSM: SU-39176-6
+# How to exit FSM: SU-39176-6
 
 You can use Syscon Rebuilder to exit/enter FSM boot mode.
 
@@ -73,6 +73,8 @@ Type | Value | Comment
 **00-03** | 1 or 2 | usually 1
 **04-07** | 2 or 3 | _or can try other numbers until success_ 
 **08-0B** | 1 (Current FW) or 2 (Previos FW) | _in very rare cases you can use 3 (Before Previous FW) and etc_ 
+
+**Notes:**
 
 You can use hint for Type 04-07. Open `Additional tools` -> `Boot modes` and turn on _Show duplicates_.
 
